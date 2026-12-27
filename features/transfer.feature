@@ -24,7 +24,7 @@ Funcionalidade: Transferência de fundos
       | valor       |
       | 0           |
       | -100        |
-      | 500  |
+      | 5000000000  |
 
   Cenário: Tentar transferir sem preencher os campos obrigatórios
     Dado que estou autenticado no ParaBank

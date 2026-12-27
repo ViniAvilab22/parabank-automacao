@@ -19,9 +19,9 @@ Funcionalidade: Login
     Então devo visualizar a mensagem "The username and password could not be verified."
 
     Exemplos:
-      | usuario          | senha          |
-      | usuario_invalido | senha123       |
-      | usuario_teste    | senha_incorreta |
+      | usuario                | senha                |
+      | usuario_invalidolalala | senha123             |
+      | usuario_teste          | senha_incorretazzzzz |
 
   Cenário: Login sem preencher as credenciais
     Dado que estou na página inicial do ParaBank

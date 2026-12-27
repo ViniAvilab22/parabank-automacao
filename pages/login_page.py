@@ -18,6 +18,12 @@ class LoginPage(BasePage):
     ERROR_MESSAGE = (By.CSS_SELECTOR, "p.error")
 
     def acessar_pagina(self):
+        self.acessar(
+            "https://parabank.parasoft.com/parabank/logout.htm"
+        )
+
+        self.driver.delete_all_cookies()
+
         self.acessar(self.URL)
 
     def realizar_login(self, usuario, senha):
